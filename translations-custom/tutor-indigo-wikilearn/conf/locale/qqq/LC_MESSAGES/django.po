@@ -1,0 +1,257 @@
+# Translation of WikiLearn - Indigo theme (backend) to Message documentation (Message documentation)
+# Exported from translatewiki.net
+#
+# Author: Srf123
+# --
+# This file is part of the WikiLearn Project
+# This file is distributed under the same license as the WikiLearn package.
+#
+msgid ""
+msgstr ""
+""
+"PO-Revision-Date: 2026-12-10 12:05:48+0000\n"
+"X-POT-Import-Date: 2026-09-10 14:30:34+0000\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: qqq\n"
+"Project-Id-Version: WikiLearn - Indigo theme (backend)\n"
+"Report-Msgid-Bugs-To: translatewiki.net\n"
+"X-Translation-Project: translatewiki.net <https://translatewiki.net>\n"
+"X-Generator: MediaWiki 1.48.0-alpha; Translate 2026-09-08\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: tutorindigo/templates/indigo/lms/templates/static_templates/about.html:14
+msgid "WikiLearn, hosted by the Wikimedia Foundation, is a dedicated learning platform for the Wikimedia movement. It offers a comprehensive range of self-paced and instructor-led courses aimed at capacity building and leadership development within the Wikimedia community. Courses on WikiLearn are collaboratively developed by and for Wikimedians with a commitment to accessibility and diversity. For inquiries, contact the Community Development team at "
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/header/navbar-not-authenticated.html:40
+msgid "Discover courses"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:16
+msgid "Unlock The World’s Knowledge"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:65
+msgid "Featured"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:66
+msgid "Recently Added"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:67
+msgid "All Courses"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:80
+msgid "See what we have been up to"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:81
+msgid "View All News >"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:87
+msgid "19 April 2021"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:92
+msgid "Wikipedia readers in Latin America invited to support 20 years of free knowledge through new fundraising campaign"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:95
+msgid "By Pats Pena"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:96
+#: tutorindigo/templates/indigo/lms/templates/index.html:112
+msgid "Read More >"
+msgstr "{{Identical|Read more}}"
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:107
+msgid "26 Februrary 2021"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:110
+msgid "Wikipedia needs local journalism and the open Web"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:111
+msgid "By Jan Gerlach"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:125
+msgid "Subscribe to news about ongoing projects and initiatives"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/index.html:131
+msgid "Subscribe"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/courseware/course_about.html:88
+msgid "Already Enrolled"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/courseware/courses.html:49
+#: tutorindigo/templates/indigo/lms/static/js/courses.js:24
+msgid "What to study next?"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/certificates/_accomplishment-rendering.html:27
+msgid "has successfully completed"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/certificates/_accomplishment-rendering.html:28
+msgid "the"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/certificates/_accomplishment-rendering.html:28
+msgid "program."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/certificates/_accomplishment-rendering.html:65
+msgid "Certificate"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/certificates/_accomplishment-rendering.html:65
+msgid "of Achievement"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/learner_dashboard/program_card.underscore:34
+msgid "Remaining"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/discovery/course_card.underscore:26
+#, python-format
+msgid "Starts: %(start_date)s"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:17
+#, python-brace-format
+msgid "Sign in to continue learning as {email}"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:19
+msgid "Sign in to continue learning"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:22
+#, python-brace-format
+msgid "You already have an edX account with your {enterprise_name} email address."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:24
+#, python-brace-format
+msgid "Going forward, your account information will be updated and maintained by {enterprise_name}."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:26
+#, python-brace-format
+msgid "You can view your information or unlink from {enterprise_name} anytime in your Account Settings."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:28
+msgid "To continue learning with this account, sign in below."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:30
+msgid "Sign In with"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:37
+msgid "Sign in here using your email address and password, or use one of the providers listed below."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:39
+msgid "Sign in here using your email address and password."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:41
+msgid "If you do not yet have an account, use the button below to register."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:46
+msgid "Use my university info"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:51
+msgid "or sign in with"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:64
+msgid "Sign in with"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:75
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:102
+#, python-format
+msgid "Sign in with %(providerName)s"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:85
+msgid "First time here?"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:90
+msgid "Create an account with"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:109
+msgid "Create Your Account via Meta-Wiki"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:109
+msgid "It's quick and easy! Make sure to use a valid email to unlock all courses and content. This helps ensure you can recover your account if you forget your password or encounter login issues."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:110
+msgid "You can see this"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:110
+msgid "video"
+msgstr "{{Identical|Video}}"
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:110
+msgid "in case you need more help"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/login.underscore:111
+msgid "Tip: Did you know WikiLearn is available in multiple languages? Check the menu in the top right to switch to yours!"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:6
+#, python-brace-format
+msgid "Already have an {platformName} account?"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:17
+msgid "Create an account using"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:30
+#, python-format
+msgid "Create account using %(providerName)s."
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:37
+msgid "Use my institution/campus credentials"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:44
+msgid "or create a new one here"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:49
+msgid "Create an Account"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/templates/student_account/register.underscore:62
+msgid "Support education research by providing additional information"
+msgstr ""
+
+#: tutorindigo/templates/indigo/lms/static/js/courses.js:27
+msgid "Show All Courses"
+msgstr ""
+

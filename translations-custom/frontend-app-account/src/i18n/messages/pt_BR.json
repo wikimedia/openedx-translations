@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Felipe L. Ewald"
+		]
+	},
+	"notification.dropdown.select.course": "Selecione um curso no qual você esteja matriculado para visualizar as preferências de notificação dele."
+}
